@@ -1,11 +1,13 @@
 ---
 import ApplicationForm from "../components/applicationForm";
+import ServiceBanner from "../components/ServiceBanner";
 import logo from "../assets/cncelectricco-logo.webp";
 import Layout from "../layouts/Layout.astro";
 import "../styles/global.css";
 ---
 
 <Layout title="Careers" description="Join the C&C Construction & Electrical team in Lowell, NC. Apply online for electrical and construction positions.">
+  <ServiceBanner client:load />
   <nav class="bg-gradient-to-r from-black via-gray-900 to-black shadow-2xl border-b border-yellow-500/30">
     <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-10">
       <div class="flex items-center justify-between h-24">

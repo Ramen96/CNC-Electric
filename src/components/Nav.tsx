@@ -1,6 +1,7 @@
 import { useState, useEffect, type ReactNode } from "react";
 import { FaFacebook, FaInstagram, FaLinkedin } from "react-icons/fa";
 import logo from "../assets/cncelectricco-logo.webp";
+import ServiceBanner from "./ServiceBanner";
 
 interface HoverCardProps {
   children: ReactNode;
@@ -116,6 +117,8 @@ export default function Nav() {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 translate-y-0 ${scrolled || mobileMenuOpen ? "bg-black border-b border-yellow-500/30 shadow-2xl" : "bg-transparent"
         }`}
     >
+      <ServiceBanner hideOnScroll />
+
       {/* Desktop Navigation */}
       <div className="hidden xl:flex items-center justify-between h-20 px-8">
 
