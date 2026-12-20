@@ -1,0 +1,5 @@
+# Cloudflare Pages: static Astro site in dist/ plus Pages Functions in functions/.
+# Secrets and email addresses are set in the Cloudflare dashboard (or .dev.vars locally).
+name = "cnc-electric"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-01"

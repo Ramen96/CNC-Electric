@@ -1,0 +1,6 @@
+# Copy to .dev.vars for `npm run preview:cf`. Set the same values in the
+# Cloudflare dashboard (Pages project > Settings > Variables and Secrets).
+SENDGRID_API_KEY=
+SENDGRID_SENDER_EMAIL=
+HR_EMAIL=
+CONTACT_EMAIL=

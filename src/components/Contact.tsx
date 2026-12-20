@@ -76,7 +76,7 @@ export default function Contact() {
   };
 
   const handleContactSubmit = async (formData: ContactFormData) => {
-    const apiUrl = import.meta.env.VITE_API_URL || "";
+    const apiUrl = import.meta.env.PUBLIC_API_URL || "";
     try {
       const response = await fetch(`${apiUrl}/api/contact`, {
         method: "POST",
