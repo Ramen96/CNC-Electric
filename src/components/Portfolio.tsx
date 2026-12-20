@@ -1,11 +1,11 @@
 import { useState, useEffect, useCallback, useRef } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import blueRidgeMountain from "../assets/BlueMountainRidge.png";
-import dunkinDonutsImg from "../assets/DunkinDonuts.png";
-import greaseMonkeyImg from "../assets/GreaseMonkey.png";
-import yugenSushi from "../assets/Yugen_Sushi.png";
-import yugenSushi2 from "../assets/YugenSushi2.png";
-import yugenSushi3 from "../assets/Photo3.jpg";
+import blueRidgeMountain from "../assets/BlueMountainRidge.webp";
+import dunkinDonutsImg from "../assets/DunkinDonuts.webp";
+import greaseMonkeyImg from "../assets/GreaseMonkey.webp";
+import yugenSushi from "../assets/Yugen_Sushi.webp";
+import yugenSushi2 from "../assets/YugenSushi2.webp";
+import yugenSushi3 from "../assets/Photo3.webp";
 
 interface Project {
   title: string;
@@ -148,7 +148,7 @@ export default function Portfolio() {
       {/* Preload images */}
       <div className="hidden">
         {projects.map((project, index) => (
-          <img key={index} src={project.image.src} alt="" />
+          <img key={index} src={project.image.src} alt="" loading="lazy" />
         ))}
       </div>
 
@@ -242,12 +242,14 @@ export default function Portfolio() {
             <div className="absolute bottom-4 right-4 flex space-x-2 z-20 lg:bottom-8 lg:right-8">
               <button
                 onClick={prevProject}
+                aria-label="Previous project"
                 className="w-10 h-10 rounded-full bg-black/30 border border-yellow-500/20 flex items-center justify-center text-white hover:bg-yellow-600/50 hover:scale-110 active:scale-90 transition-all duration-200"
               >
                 <ChevronLeft className="w-5 h-5" />
               </button>
               <button
                 onClick={nextProject}
+                aria-label="Next project"
                 className="w-10 h-10 rounded-full bg-black/30 border border-yellow-500/20 flex items-center justify-center text-white hover:bg-yellow-600/50 hover:scale-110 active:scale-90 transition-all duration-200"
               >
                 <ChevronRight className="w-5 h-5" />

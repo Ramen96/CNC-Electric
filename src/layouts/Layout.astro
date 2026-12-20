@@ -1,14 +1,24 @@
 ---
 import "../styles/global.css";
+
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const {
+	title,
+	description = "C&C Construction & Electrical provides commercial and industrial electrical services in Lowell, NC and the surrounding Gaston County and Charlotte area.",
+} = Astro.props;
 ---
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.ico" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>C&C Electric</title>
+		<meta name="description" content={description} />
+		<title>{title ? `${title} | C&C Electric` : "C&C Electric"}</title>
 	</head>
 	<body>
 		<slot />

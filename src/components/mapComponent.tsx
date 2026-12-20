@@ -72,7 +72,7 @@ export default function MapComponent() {
       });
 
       // Add marker with popup
-      L.marker([COMPANY_LAT, COMPANY_LNG], { icon: markerIcon })
+      L.marker([COMPANY_LAT, COMPANY_LNG], { icon: markerIcon, alt: "C&C Construction & Electrical office location", title: "C&C Construction & Electrical" })
         .addTo(map)
         .bindPopup(`
           <div style="

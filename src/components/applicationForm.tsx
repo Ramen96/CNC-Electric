@@ -373,23 +373,23 @@ export default function ApplicationForm() {
                   {formData.educationRecords.map((record, index) => (
                     <tr key={index} className="border-b border-gray-700">
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.institution} onChange={(e) => handleEducationChange(index, "institution", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.institution} aria-label={`School or training body, row ${index + 1}`} onChange={(e) => handleEducationChange(index, "institution", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.subject} onChange={(e) => handleEducationChange(index, "subject", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.subject} aria-label={`Subject studied, row ${index + 1}`} onChange={(e) => handleEducationChange(index, "subject", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.qualification} onChange={(e) => handleEducationChange(index, "qualification", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.qualification} aria-label={`Qualification or level, row ${index + 1}`} onChange={(e) => handleEducationChange(index, "qualification", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.dateGained} onChange={(e) => handleEducationChange(index, "dateGained", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.dateGained} aria-label={`Date gained, row ${index + 1}`} onChange={(e) => handleEducationChange(index, "dateGained", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <button type="button" onClick={addEducationRecord} className="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded transition duration-200">
+            <button type="button" onClick={addEducationRecord} className="px-4 py-2 bg-amber-700 hover:bg-amber-800 text-white rounded transition duration-200">
               Add Education Record
             </button>
           </Section>
@@ -411,17 +411,17 @@ export default function ApplicationForm() {
                   {formData.trainingRecords.map((record, index) => (
                     <tr key={index} className="border-b border-gray-700">
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.course} onChange={(e) => handleTrainingChange(index, "course", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.course} aria-label={`Training course, row ${index + 1}`} onChange={(e) => handleTrainingChange(index, "course", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                       <td className="p-2 border border-gray-700">
-                        <input type="text" value={record.date} onChange={(e) => handleTrainingChange(index, "date", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
+                        <input type="text" value={record.date} aria-label={`Training date, row ${index + 1}`} onChange={(e) => handleTrainingChange(index, "date", e.target.value)} className="w-full p-1 bg-black text-white border-none focus:ring-1 focus:ring-amber-500" />
                       </td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <button type="button" onClick={addTrainingRecord} className="px-4 py-2 bg-amber-600 hover:bg-amber-700 text-white rounded transition duration-200">
+            <button type="button" onClick={addTrainingRecord} className="px-4 py-2 bg-amber-700 hover:bg-amber-800 text-white rounded transition duration-200">
               Add Training Record
             </button>
           </Section>

@@ -1,5 +1,5 @@
 ---
-import heroImg from "../assets/hero.jpg";
+import heroImg from "../assets/hero.webp";
 import { Zap, MapPin, Clock } from '@lucide/astro';
 
 const stats = [
@@ -31,6 +31,7 @@ const cards = [
       src={heroImg.src}
       alt="Close-up of industrial electrical wiring and conduits"
       class="w-full h-full object-cover blur-xs"
+      fetchpriority="high"
     />
   </div>
 
@@ -113,7 +114,7 @@ const cards = [
                 }
               </div>
               <div>
-                <h4 class="text-yellow-400 font-semibold mb-1 text-sm">{card.title}</h4>
+                <h2 class="text-yellow-400 font-semibold mb-1 text-sm">{card.title}</h2>
                 <div class="text-gray-300 text-xs">
                   <span set:html={card.content} />
                   <br />
@@ -142,7 +143,7 @@ const cards = [
             <MapPin class="w-5 h-5 text-yellow-400" />
           </div>
           <div>
-            <h4 class="text-yellow-400 font-semibold mb-1 text-sm">Our Location</h4>
+            <h2 class="text-yellow-400 font-semibold mb-1 text-sm">Our Location</h2>
             <address class="text-gray-300 not-italic text-xs">
               510 West 1st Street<br />
               Lowell, NC 28098<br />
@@ -162,7 +163,7 @@ const cards = [
             <Clock class="w-5 h-5 text-yellow-400" />
           </div>
           <div>
-            <h4 class="text-yellow-400 font-semibold mb-1 text-sm">Business Hours</h4>
+            <h2 class="text-yellow-400 font-semibold mb-1 text-sm">Business Hours</h2>
             <div class="text-gray-300 text-xs">
               Monday - Friday: 7AM - 3PM<br />
               <span class="text-yellow-300 font-medium">Weekends: Closed</span>
